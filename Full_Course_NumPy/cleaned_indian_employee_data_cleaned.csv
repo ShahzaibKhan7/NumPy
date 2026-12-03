@@ -1,0 +1,25 @@
+Emp_ID,Name,Age,Salary (INR),Experience (Years),City,Department,Performance Rating
+101,Amit Sharma,27,1230227.2727272727,4.0,Delhi,IT,4.5
+102,Riya Gupta,32,1230227.2727272727,8.0,Mumbai,HR,3.8
+103,Rajesh Verma,45,1230227.2727272727,,Bangalore,Finance,4.9
+104,Priya Singh,29,1230227.2727272727,6.0,Kolkata,IT,4.2
+105,Sunil Kumar,26,1230227.2727272727,3.0,Chennai,Sales,4.5
+106,Alok Mehta,52,1230227.2727272727,28.0,Hyderabad,Operations,5.0
+107,Kavita Yadav,31,1230227.2727272727,10.0,Pune,IT,4.0
+109,Deepika Reddy,48,1230227.2727272727,30.0,Bangalore,Management,5.0
+110,Ramesh Patil,29,1230227.2727272727,6.0,Kolkata,IT,4.2
+111,Meera Nair,34,1230227.2727272727,9.0,Kochi,HR,4.3
+112,Sameer Desai,37,1230227.2727272727,15.0,Delhi,Finance,4.8
+113,Swati Joshi,29,1230227.2727272727,5.0,Mumbai,IT,4.6
+114,Vinod Iyer,55,1230227.2727272727,35.0,Chennai,Management,5.0
+115,Anjali Saxena,23,1230227.2727272727,1.0,Pune,HR,3.9
+116,Manish Khanna,40,1230227.2727272727,18.0,Hyderabad,Operations,4.7
+117,Arjun Pandey,31,1230227.2727272727,7.0,Jaipur,IT,4.4
+118,Neha Kapoor,28,1230227.2727272727,4.0,Bangalore,IT,3.8
+119,Amit Sharma,27,1230227.2727272727,4.0,Delhi,IT,4.5
+120,Rohit Bansal,36,1230227.2727272727,12.0,Mumbai,Finance,4.9
+121,Suresh Choudhe,42,1230227.2727272727,20.0,Hyderabad,Operations,4.5
+122,Sneha Tiwari,25,1230227.2727272727,2.0,Kolkata,Sales,3.6
+123,Gopal Das,51,1230227.2727272727,32.0,Kochi,Management,4.9
+124,Preeti Sharma,33,1230227.2727272727,8.0,Pune,HR,4.1
+126,Kiran Kumar,29,1230227.2727272727,5.0,Mumbai,IT,4.5
